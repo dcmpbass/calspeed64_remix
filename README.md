@@ -11,5 +11,3 @@ This tree contains documentation and metadata only. Bring your own supported cop
 ## Related work
 
 - [sp00nznet/MidwayRecomp](https://github.com/sp00nznet/MidwayRecomp)
-
-We welcome cooperation with existing projects. A project row does not reserve a game or confer exclusive ownership.
